@@ -11,6 +11,7 @@ The notebook reads every file below from `https://raw.githubusercontent.com/Pois
 | `data/final/border_pairs.csv` | Pairs of communes that share a border |
 | `data/final/communes_map.geojson` | Simplified commune boundaries for the map |
 | `figures/dag.png`, `figures/dag_dagitty.png` | The causal diagram (two versions) |
+| `figures/aerial_villages.jpg`, `figures/aerial_roofs.jpg` | Aerial photos of Arni and Oberlunkhofen (© swisstopo, SWISSIMAGE) |
 | `figures/photo_farm.jpg` | Photo of farm buildings with solar panels (see licence below) |
 | `results/feedin_results.csv`, `results/feedin_correlation.csv` | Stored regression results of the feed-in comparison (coefficients only) |
 
@@ -21,3 +22,5 @@ All tables are built from public data: SFOE register of electricity production p
 The feed-in tariffs come from VESE's pvtarif database under licence and are **not** in this repository. Only the aggregate regression results are here. *Données des tarifs de rétribution : VESE / pvtarif.ch (http://www.vese.ch, http://www.pvtarif.ch).*
 
 `figures/photo_farm.jpg`: "Barns-with-Solar-Panels.jpg" by GabrielleMerk, Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Barns-with-Solar-Panels.jpg), licence CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Resized to 1920 px wide, otherwise unchanged.
+
+`figures/aerial_villages.jpg` and `figures/aerial_roofs.jpg`: aerial photos © swisstopo (SWISSIMAGE), Federal Office of Topography, free geodata (https://www.swisstopo.admin.ch/en/terms-of-use-free-geodata-and-geoservices), taken from the swisstopo WMS (wms.geo.admin.ch) and resized.
